@@ -46,3 +46,7 @@ The [tests](tests/test_capture.py) project a synthetic 3D point before and after
 4. **Refinement and viewing** — Reduce projection errors and display the points and cameras in an interactive Plotly viewer.
 5. **Matching experiment** — Compare classical SIFT descriptor matching with pretrained LightGlue on the same photos.
 6. **Evaluation** — Measure reconstruction quality on 8–12 photo scenes and document failure cases.
+
+## Learning guide
+
+Follow a point from image pixels to 3D and check the geometry with small projection experiments. See [AGENTS.md](AGENTS.md) for guided exercises and debugging tips.
